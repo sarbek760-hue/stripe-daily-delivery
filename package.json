@@ -1,0 +1,14 @@
+{
+  "name": "stripe-daily-delivery-service",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "node-cron": "^3.0.3",
+    "pg": "^8.13.1",
+    "stripe": "^17.5.0"
+  }
+}
